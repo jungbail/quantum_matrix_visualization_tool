@@ -106,4 +106,9 @@ The full matrices for $n$ qubits are $2^n \times 2^n$, so at **5 or more qubits*
 ## Author
 
 Bailey Jung
+
+## Acknowledgments
+
+Parts of this package were developed with the help of Claude (Anthropic).
+
 # quantum_matrix_visualization_tool
