@@ -19,10 +19,10 @@ Values are written exactly where possible: $\tfrac{1}{\sqrt{2}}$ instead of `0.7
 
 ## Installation
 
-Install from GitHub:
+Install from [PyPI](https://pypi.org/project/quantum-matrix-viz/):
 
 ```bash
-pip install git+https://github.com/jungbail/quantum_matrix_visualization_tool
+pip install quantum-matrix-viz
 ```
 
 Requires Python 3.10 or newer. This installs Qiskit 2.x, NumPy, SymPy and IPython.
