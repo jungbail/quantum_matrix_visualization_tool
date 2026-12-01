@@ -4,12 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "quantum_matrix_viz"
-version = "0.0.3"
+version = "0.0.4"
 authors = [
     { name="Bailey Jung", email="baileykjung@gmail.com"}
 ]
 description="This package is aimed at helping visualize the matrix math in a quantum circuit."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 classifiers = [
     "Programming Language :: Python :: 3",
