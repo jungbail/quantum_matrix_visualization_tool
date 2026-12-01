@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum_matrix_viz"
+version = "0.0.1"
+authors = [
+    { name="Bailey Jung", email="baileykjung@gmail.com"}
+]
+description="This package is aimed at helping visualize the matrix math in a quantum circuit."
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "qiskit>=2.6, <3",
+    "numpy",   # already installed by qiskit; listed because the package imports it directly
+    "sympy",   # needed by qiskit's array_to_latex, which qiskit no longer installs itself
+    "ipython", # displays the equations in Jupyter (show, render_steps)
+]
+
+[project.urls]
+Homepage = "https://github.com/jungbail/quantum_matrix_visualization_tool"
